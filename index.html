@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3a322a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>MebliBook</title>
+<meta name="claude:search" content="Попередній перегляд застосунку MebliBook: простий облік об'єктів і оплат для меблярів. Можна додати об'єкт, оплату в гривнях, доларах чи євро, виправити суму і змінити статус; усе зберігається на пристрої. Темно-коричнева шапка, білі картки, мобільний вигляд.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+:root{--brand:#3a322a;--accent:#9a6b42;--bg:#f2f1ee;--card:#fff;--ink:#1e1e1e;--soft:#7a7068;--line:#e6e1da}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Manrope,system-ui,-apple-system,sans-serif}
+header{background:var(--brand);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 14px;display:flex;align-items:center;gap:10px}
+header h1{margin:0;font-size:22px;flex:1}header button{background:#ffffff22;color:#fff;border:0;border-radius:999px;padding:8px 12px;font:inherit;font-size:14px}
+main{max-width:640px;margin:0 auto;padding:12px}
+.card{background:var(--card);border-radius:18px;padding:14px 16px;margin-bottom:12px;box-shadow:0 4px 14px -10px #0003}
+h2{margin:0 0 10px;font-size:18px}h3{margin:16px 0 6px;font-size:15px;color:var(--soft)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+.row.void{opacity:.5;text-decoration:line-through}
+.item{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 0;font:inherit;text-align:left;color:inherit}
+.item small,.soft{color:var(--soft)}
+.add{display:flex;gap:8px;margin-top:10px}.add input{flex:1;min-width:0}
+input,select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0}
+button{font:inherit;border:0;border-radius:12px;padding:10px 14px;background:var(--accent);color:#fff}
+.back{background:none;color:var(--accent);padding:0 0 8px}.danger{background:none;color:#b3412e;margin-top:14px;padding:0}
+.badge{font-style:normal;font-size:12px;background:#f4d6d2;color:#8a2b1d;border-radius:8px;padding:2px 6px}
+.conflict{background:#fbefe9;border-radius:12px;padding:10px;margin:8px 0}.conflict p{margin:4px 0 8px}
+#sync{display:flex;justify-content:space-between;align-items:center;gap:10px}#sync small{display:block;color:var(--soft)}#sync button{white-space:nowrap}
+#hint{background:#fff7e6}
+</style>
+</head>
+<body>
+<header><h1>MebliBook</h1><button id="signIn">Увійти через Google</button></header>
+<main>
+  <section class="card" id="sync"></section>
+  <section class="card" id="hint" hidden>Щоб поставити MebliBook на екран: у Safari натисніть «Поділитися» → «На початковий екран».</section>
+  <div id="main"></div>
+</main>
+<script type="module" src="ui/app.js?v=1"></script>
+</body>
+</html>
