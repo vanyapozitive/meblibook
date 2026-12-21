@@ -21,5 +21,5 @@ export const PRODUCT = {
   drive: { folderName: 'MebliBook', compactAfterOps: 50 },
   mirror: { everyMs: 20 * 60 * 1000, readOnlyNote: 'Тільки для перегляду — редагуйте в MebliBook' },
   // filled when the Google Cloud project exists; empty = local-only mode
-  googleClientId: ''
+  googleClientId: '418905473238-5s7bvq594vdrbuchvss45s357m6g6gih.apps.googleusercontent.com'
 };
