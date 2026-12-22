@@ -1,7 +1,7 @@
 // HTML and this file: always from the network when online (no stale shell after an update).
 // Versioned assets (?v=N): cache first. Offline: everything from cache.
-const CACHE = 'mb-2.0.0-mxx07c2j';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'app.js?v=2.0.0-mxx07c2j'];
+const CACHE = 'mb-2.0.0-mxyg2dob';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'app.js?v=2.0.0-mxyg2dob'];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
