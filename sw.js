@@ -1,7 +1,7 @@
 // HTML and this file: from the network when online (no stale shell after an update); a weak signal (no answer in 4 s) → the saved copy.
 // Versioned assets (?v=N): cache first. Offline: everything from cache.
-const CACHE = 'mb-2.0.0-mxyul73p';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'app.js?v=2.0.0-mxyul73p'];
+const CACHE = 'mb-2.0.0-mxyvez5l';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'app.js?v=2.0.0-mxyvez5l'];
 const WAIT = 4000;
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
